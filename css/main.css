@@ -1,0 +1,388 @@
+
+@font-face {
+    font-family: 'Livvic';
+    src: url('../font/Livvic-Bold.woff2') format('woff2');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Livvic';
+    src: url('../font/Livvic-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+
+.h1,h2,h3,ul{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #014e56;
+    font-family: 'Livvic', sans-serif;
+}
+
+
+/* header */
+
+.container {
+    width: 1110px;
+    margin: 0 auto;
+}
+.site-header {
+    margin-top: 73px;
+    margin-bottom: 129px;
+}
+
+.header-logo-part {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.header-navbar {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.header-link {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: white;
+}
+
+.header-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-btn {
+    width: 153px;
+    padding: 10px 0;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: white;
+    border-radius: 24px;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+    transition: all 0.4s;
+}
+
+.header-link:hover{
+    color: #F67E7E;
+    transform: scale(2) rotate(360deg);
+}
+
+.header-btn:hover{
+    color: black;
+    background-color: white;
+}
+
+.header-link:active{
+    color: yellow;
+}
+
+
+/* main-hero-section */
+
+.hero-section {
+    background-image: url("../img/background-1.svg");
+    background-repeat: no-repeat;
+    background-position: calc(50% - 718px) 0;
+    background-size: 200px 200px;
+    
+}
+
+.hero {
+    padding-bottom: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: url(../img/background-2.svg);
+    background-repeat: no-repeat;
+    background-size: 358px 100px;
+    background-position: right bottom;
+}
+
+.hero-tittle-wrapper {
+    width: 600px;
+}
+
+.hero-tittle {
+    font-weight: 600;
+    font-size: 100px;
+    line-height: 100px;
+    letter-spacing: 0px;
+    color: white;
+}
+
+.hero-color-pink{
+    color: #f67e7e;
+}
+
+.hero-text-wrapper {
+    width: 445px;
+}
+
+.hero-line{
+    display: inline-block;
+    margin-bottom: 79px;
+    width: 50;
+    height: 4px;
+    color: #79c8c7;
+}
+
+.hero-text {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+
+/* main-work-section */
+
+.work-section {
+    background-color: #012F34;
+    background-image: url(../img/background-3.svg);
+    background-repeat: no-repeat;
+    background-size: 100px 244px;
+    background-position: right bottom;
+}
+
+.work{
+    width: 1440px;
+    height: 400px;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    padding-top: 170px;
+}
+
+.work-tittle-wrapper {
+padding-left: 165px;
+width: 445px;
+height: 144px;
+}
+
+.work-tittle {
+font-size: 48px;
+top: 898px;
+color: white;
+}
+
+.work-list {
+    padding-right: 80px;
+}
+
+.work-item {
+    display: flex;
+    padding-right: 130px;
+}
+
+.work-img {
+    padding-right: 20px;
+}
+
+.work-box {
+width: 445px;
+height: 94px;
+}
+
+.work-item-tittle {
+color: #F67E7E;
+padding-bottom: 10px;
+}
+
+.work-item-subtext {
+    color: #FFFFFF;
+}
+
+
+/* main-move-section */
+
+.move-section{
+    background-image: url(../img/background-4.svg),url(../img/background-5.svg);
+    background-repeat: no-repeat;
+    background-position: left top, right bottom;
+    background-size: 147px 100px, 190px 100px;
+}
+
+.move {
+    width: 1110px;
+    height: 680px;
+}
+
+.move-tittle-wrapper {
+    width: 830px;
+    height: 100px;
+    padding-top: 115px;
+    padding-left: 120px;
+}
+
+.move-tittle {
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 48px;
+    letter-spacing: 0px;
+    text-align: center;
+}
+
+.move-item{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 70px;
+}
+
+.move-box-text {
+    width: 338px;
+    height: 100px;
+    font-size: 18px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.move-subtittle{
+    color: #79C8C7;
+    padding-top: 25px;
+    padding-bottom: 5px;
+}
+
+.move-img{
+    padding-top: 30px;
+}
+
+.move-subtext:active{
+     transform: scale(2) rotate(360deg);
+     color: black;
+     background-color: white;
+}
+
+/* main-build-section */
+
+.build-section {
+    background-color: #F67E7E;
+    background-image: url(../img/background-6.svg);
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    background-size: 168px 122px
+
+}
+
+.build {
+    width: 1440px;
+    height: 196px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.build-tittle-wrapper {
+    width: 636px;
+    height: 58px;
+    padding-left: 200px;
+}
+
+.build-tittle {
+    font-size: 60px;
+    color: #012F34;
+}
+
+.box-btn{
+    margin-right: 50px;
+}
+
+.build-btn {
+    width: 168px;
+    padding: 11px 0;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: white;
+    border-radius: 24px;
+    border: 2px solid #ffffff;
+    background-color: transparent;
+}
+
+.build-btn:hover{
+    color: black;
+    background-color: white;
+}
+
+.build-tittle:hover{
+    color: white;
+} 
+
+/* footer */
+
+.site-footer {
+    background-color: #002529;
+}
+
+.end {
+    width: 1440px;
+    height: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.end-link {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+}
+
+.end-wrapper-subtext {
+    width: 250px;
+    height: 100px;
+}
+
+.end-subtext {
+    font-weight: 600px;
+    font-size: 18px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: #FFFFFF;
+}
+
+.end-box{
+    display: flex;
+    gap: 15px;
+    width: 24px;
+    height: 24px;
+    padding-right: 30px;
+}
+
+.end-link:hover{
+    color: #F67E7E;
+}
+
+.end-social:hover{
+    color: black;
+}
+ 
+.end-link:active{
+    color: yellow;
+}

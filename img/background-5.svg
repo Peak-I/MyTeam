@@ -1,0 +1,7 @@
+<svg width="188" height="100" viewBox="0 0 188 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 8">
+<rect id="Rectangle" width="100" height="100" transform="matrix(1 0 0 -1 88 100)" fill="#2C6269"/>
+<path id="Combined Shape Copy" d="M100 0C44.7715 0 0 44.7715 0 100C0 155.228 44.7715 200 100 200C155.228 200 200 155.228 200 100C200 44.7715 155.228 0 100 0ZM88 67C106.225 67 121 81.7746 121 100C121 118.225 106.225 133 88 133C69.7746 133 55 118.225 55 100C55 81.7746 69.7746 67 88 67Z" fill="#012F34"/>
+<path id="Combined Shape" fill-rule="evenodd" clip-rule="evenodd" d="M88 56H188V60H88V56ZM88 64H188V68H88V64ZM188 72H88V76H188V72ZM88 80H188V84H88V80ZM188 88H88V92H188V88ZM88 96H188V100H88V96Z" fill="#79C8C7"/>
+</g>
+</svg>
